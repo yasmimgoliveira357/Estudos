@@ -1,0 +1,12 @@
+Algortimo Como escovar os dentes
+
+Variaveis dente, lingua, escova, creme dental, agua //Ingredientes
+
+Inicio //Como fazer
+
+	pegar("escova e aplicar creme dental")
+	escovar("os dentes em movimentos circulares por 2 minutos")
+	escovar("a parte interna, externa e superficie de mastigação")
+	escovar(" a lingua")
+	enxaguar("a boca com agua")
+	guardar(" a escova e limpar a pia")

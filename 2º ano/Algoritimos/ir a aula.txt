@@ -1,0 +1,13 @@
+Algoritmo Ir à aula
+
+variaveis despertador, dentes, uniforme, livros, cadernos, café da manhã //Ingredientes
+
+	acordar("e desligar o despertador")
+	escovar("os dentes")
+	arrumar("vestir roupa ou uniforme da escola")
+	conferir("material necessário e verificar o que falta")
+	tomar("cafe da manha")
+	ir("até o ponto de transporte ou sair para escola")
+	chegar("na sala de aula a tempo")
+	prestar("atençao na aula")
+	participar("da aula")

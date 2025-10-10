@@ -1,0 +1,18 @@
+Algoritmo Como fazer um bolo
+
+variáveis farinha, açucar, ovos, leite, fermento //Ingredientes
+
+Inicio //Como Fazer
+
+	preaquecer("forno a 180°") 
+	misturar ("ingredientes secos na panela")
+	adicionar("ingredientes liquidos")
+	misturar("até virar uma massa homogenea")
+	despejar("massa na forma")
+	levar("ao forno a 180°")
+	verificar("com palito")
+	retirar("o bolo do forno")
+	esperar("o bolo esfriar")
+	
+	
+Fim
