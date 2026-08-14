@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetYasmin - Painel Administrativo</title>
+
+    <!-- Bootstrap 5 CSS (Única fonte de estilo) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        xintegrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+
+    <!-- CABEÇALHO / NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-black border-bottom border-info border-2 py-3 shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                        class="bi bi-heart-pulse-fill text-info" viewBox="0 0 16 16">
+                        <path
+                            d="M1.475 9C2.702 10.84 4.779 12.871 8 15c3.221-2.129 5.298-4.16 6.525-6H12a.5.5 0 0 1-.464-.314l-1.457-3.642-1.598 5.593a.5.5 0 0 1-.945.049L5.889 6.568l-1.473 2.21A.5.5 0 0 1 4 9H1.475Z" />
+                        <path
+                            d="M.88 8C-2.427 1.68 4.41-2 7.823 1.143c.06.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17C11.59-2 18.426 1.68 15.12 8h-2.783l-1.874-4.686a.5.5 0 0 0-.945.049L7.921 8.956 6.464 5.314a.5.5 0 0 0-.88-.091L3.732 8H.88Z" />
+                    </svg>
+                    VetYasmin <span class="badge text-bg-info ms-2">Admin</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Ir para a Clínica</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Gerenciar Animais</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <!-- TÍTULO E BOTÃO DE AÇÃO PRINCIPAL -->
+        <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 border-bottom border-secondary pb-3">
+            <div>
+                <h1 class="fw-bold text-info mb-0">Gerenciar Pacientes</h1>
+                <p class="text-secondary mt-1 mb-0">Visualize, edite ou exclua os animais cadastrados no sistema.</p>
+            </div>
+            <div class="mt-3 mt-md-0">
+                <!-- Botão para futura tela de "create" -->
+                <a href="#" class="btn btn-info text-dark shadow-sm fw-bold">
+                    + Cadastrar Novo Animal
+                </a>
+            </div>
+        </div>
+
+        <!-- TABELA DE ANIMAIS -->
+        <div class="table-responsive bg-black p-3 rounded border border-info border-opacity-25 shadow">
+            <table class="table table-dark table-hover table-striped align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col" class="text-info">ID</th>
+                        <th scope="col" class="text-info">Nome do Animal</th>
+                        <th scope="col" class="text-info">Espécie</th>
+                        <th scope="col" class="text-info">Idade</th>
+                        <th scope="col" class="text-info">Peso</th>
+                        <th scope="col" class="text-info">Raça</th>
+                        <th scope="col" class="text-info text-center" colspan="2">Ações</th>
+                    </tr>
+                </thead>
+                <tbody class="table-group-divider">
+                    <!-- LINHA 1 -->
+                    <tr>
+                        <th scope="row">1</th>
+                        <td class="fw-bold">Trovão</td>
+                        <td><span class="badge bg-info text-dark">Cavalo</span></td>
+                        <td>5 anos</td>
+                        <td>450 kg</td>
+                        <td>Mangalarga</td>
+                        <!-- Botões crus (pedagógicos) -->
+                        <td class="text-end"><a class="botao-editar" href="editar-animal.html">Editar</a></td>
+                        <td>
+                            <form class="m-0">
+                                <input type="button" class="botao-excluir" value="Excluir">
+                            </form>
+                        </td>
+                    </tr>
+
+                    <!-- LINHA 2 -->
+                    <tr>
+                        <th scope="row">2</th>
+                        <td class="fw-bold">Princesa</td>
+                        <td><span class="badge bg-info text-dark">Égua</span></td>
+                        <td>3 anos</td>
+                        <td>390 kg</td>
+                        <td>Quarto de Milha</td>
+                        <td class="text-end"><a class="botao-editar" href="editar-animal.html">Editar</a></td>
+                        <td>
+                            <form class="m-0">
+                                <input type="button" class="botao-excluir" value="Excluir">
+                            </form>
+                        </td>
+                    </tr>
+
+                    <!-- LINHA 3 -->
+                    <tr>
+                        <th scope="row">3</th>
+                        <td class="fw-bold">Rex</td>
+                        <td><span class="badge bg-secondary text-light">Cachorro</span></td>
+                        <td>4 anos</td>
+                        <td>25 kg</td>
+                        <td>Pastor Alemão</td>
+                        <td class="text-end"><a class="botao-editar" href="editar-animal.html">Editar</a></td>
+                        <td>
+                            <form class="m-0">
+                                <input type="button" class="botao-excluir" value="Excluir">
+                            </form>
+                        </td>
+                    </tr>
+
+                    <!-- LINHA 4 (Vazia/Mock) -->
+                    <tr>
+                        <th scope="row">4</th>
+                        <td class="fw-bold text-secondary">Sem Nome</td>
+                        <td><span class="badge bg-secondary">Espécie</span></td>
+                        <td class="text-secondary">--</td>
+                        <td class="text-secondary">--</td>
+                        <td class="text-secondary">--</td>
+                        <td class="text-end"><a class="botao-editar" href="editar-animal.html">Editar</a></td>
+                        <td>
+                            <form class="m-0">
+                                <input type="button" class="botao-excluir" value="Excluir">
+                            </form>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- FOOTER SIMPLES -->
+    <footer class="bg-black py-4 border-top border-info border-2 mt-auto">
+        <div class="container text-center text-secondary">
+            <p class="mb-0">&copy; 2026 VetYasmin. Painel Administrativo.</p>
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
